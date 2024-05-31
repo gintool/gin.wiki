@@ -6,7 +6,7 @@ For a specified number of iterations, RandomSampler will choose a hot method uni
 TODO
 
 reps, baselineRepeats: there are two places that testing of patches can be repeated. Each test can be repeated immediately, and the whole test suite can be repeated, interleaved with testing of the unpatched code, for timing measurements. The loop looks like this:
-`
+```
 // p: patched code
 // u: unpatched code
 for (BaselineRepeat = 1 to baselineRepeats) {
@@ -21,7 +21,7 @@ for (BaselineRepeat = 1 to baselineRepeats) {
     }
   }
 }
-`
+```
 (note, RepNumber and BaselineRepeat correspond with the columns in the output CSV)
 
 # Output:
