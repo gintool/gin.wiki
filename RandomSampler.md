@@ -14,7 +14,7 @@ for (BaselineRepeat = 1 to baselineRepeats) {
     for (repNumber = 1 to reps) {
       test(p, t) // run p on test t
     }
-    if (bestlineRepeats > 1) {
+    if (baselineRepeats > 1) {
       for (RepNumber = 1 to reps) {
         test(u, t) // run u on test t
       }    
